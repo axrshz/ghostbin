@@ -1,0 +1,26 @@
+# DB
+*.db
+*.sqlite
+pastebin.db
+
+# Secrets
+.env
+.env.*
+
+# Binaries/build
+ghostbin
+ghostbin.exe
+*.exe
+*.out
+/bin/
+/dist/
+
+# Logs
+*.log
+
+# Editor/OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+Desktop.ini
