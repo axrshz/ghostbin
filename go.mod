@@ -1,4 +1,4 @@
-module github.com/axrshz/ghostbin
+module github.com/axrshz/tinybin
 
 go 1.25.1
 
